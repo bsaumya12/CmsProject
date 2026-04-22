@@ -154,8 +154,6 @@ op.getShipcountry().sendKeys(ShippingCountry );
 op.getShipCity().sendKeys(ShippingCity);
 op.getBillcity().sendKeys(BillingCity);
 op.getSave().click();
-op.getCheckbox().click();
-op.getDeleteButton().click();
 }
 }
 

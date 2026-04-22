@@ -27,7 +27,7 @@ import objectRepository.OrganizationPage;
 
 @Listeners(ListenerImplementation.class)
 
-public class CreateOrganization extends Baseclass{
+public class CreateOrganizationTest extends Baseclass{
 	@Test
 	public void create() throws EncryptedDocumentException, IOException, InterruptedException {
 		Homepage lp= new Homepage(driver);
@@ -49,12 +49,7 @@ public class CreateOrganization extends Baseclass{
 		
 		op.createorganization(driver, organname+" "+number, Email,"Engineering", BillingAddress, ShippingAddress, BillingCity, ShippingCity, BillingCountry, ShippingCountry, Description);
 		op.getSave().click();
-		Thread.sleep(5000);
-		op.getCheckbox().click();
-		op.getDeleteButton().click();
 		
-		Alert a = driver.switchTo().alert();
-		a.accept();
 		
 		
 	

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="1" passed="0" failed="1" skipped="0">
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
     <line>
       <![CDATA[Database connected]]>
@@ -14,66 +14,102 @@
       <![CDATA[Database disconnected]]>
     </line>
   </reporter-output>
-  <suite started-at="2026-04-19T16:34:57 IST" name="Default suite" finished-at="2026-04-19T16:35:19 IST" duration-ms="21712">
+  <suite started-at="2026-04-21T18:59:33 IST" name="Default suite" finished-at="2026-04-21T18:59:56 IST" duration-ms="22590">
     <groups>
     </groups>
-    <test started-at="2026-04-19T16:34:57 IST" name="Default test" finished-at="2026-04-19T16:35:19 IST" duration-ms="21712">
-      <class name="com.crm.ClientManagementSystem.Organization.CreateOrganization">
-        <test-method is-config="true" signature="connecttoDatabase()[pri:0, instance:com.crm.ClientManagementSystem.Organization.CreateOrganization@7c6908d7]" started-at="2026-04-19T16:34:57 IST" name="connecttoDatabase" finished-at="2026-04-19T16:34:57 IST" duration-ms="12" status="PASS">
+    <test started-at="2026-04-21T18:59:33 IST" name="Default test" finished-at="2026-04-21T18:59:56 IST" duration-ms="22590">
+      <class name="com.crm.ClientManagementSystem.Organization.CreateOrganizationTest">
+        <test-method is-config="true" signature="connecttoDatabase()[pri:0, instance:com.crm.ClientManagementSystem.Organization.CreateOrganizationTest@79079097]" started-at="2026-04-21T18:59:33 IST" name="connecttoDatabase" finished-at="2026-04-21T18:59:33 IST" duration-ms="19" status="PASS">
           <reporter-output>
             <line>
               <![CDATA[Database connected]]>
             </line>
           </reporter-output>
         </test-method> <!-- connecttoDatabase -->
-        <test-method is-config="true" signature="launchBrowser()[pri:0, instance:com.crm.ClientManagementSystem.Organization.CreateOrganization@7c6908d7]" started-at="2026-04-19T16:34:58 IST" name="launchBrowser" finished-at="2026-04-19T16:35:00 IST" duration-ms="2856" status="PASS">
+        <test-method is-config="true" signature="launchBrowser()[pri:0, instance:com.crm.ClientManagementSystem.Organization.CreateOrganizationTest@79079097]" started-at="2026-04-21T18:59:34 IST" name="launchBrowser" finished-at="2026-04-21T18:59:38 IST" duration-ms="4064" status="PASS">
           <reporter-output>
             <line>
               <![CDATA[Browser launched successfully]]>
             </line>
           </reporter-output>
         </test-method> <!-- launchBrowser -->
-        <test-method signature="create()[pri:0, instance:com.crm.ClientManagementSystem.Organization.CreateOrganization@7c6908d7]" started-at="2026-04-19T16:35:00 IST" name="create" finished-at="2026-04-19T16:35:18 IST" duration-ms="17861" status="FAIL">
-          <exception class="org.openqa.selenium.UnhandledAlertException">
+        <test-method is-config="true" signature="logintoCMS()[pri:0, instance:com.crm.ClientManagementSystem.Organization.CreateOrganizationTest@79079097]" started-at="2026-04-21T18:59:38 IST" name="logintoCMS" finished-at="2026-04-21T18:59:42 IST" duration-ms="3846" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logintoCMS -->
+        <test-method signature="create()[pri:0, instance:com.crm.ClientManagementSystem.Organization.CreateOrganizationTest@79079097]" started-at="2026-04-21T18:59:42 IST" name="create" finished-at="2026-04-21T18:59:55 IST" duration-ms="13873" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- create -->
+        <test-method is-config="true" signature="LogoutCms()[pri:0, instance:com.crm.ClientManagementSystem.Organization.CreateOrganizationTest@79079097]" started-at="2026-04-21T18:59:55 IST" name="LogoutCms" finished-at="2026-04-21T18:59:55 IST" duration-ms="33" status="FAIL">
+          <exception class="org.openqa.selenium.json.JsonException">
             <message>
-              <![CDATA[unexpected alert open: {Alert text : Organization Name Already Exists!}
-  (Session info: chrome=147.0.7727.57): Organization Name Already Exists!
+              <![CDATA[java.lang.reflect.InvocationTargetException
 Build info: version: '4.40.0', revision: 'b3333f1'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '19.0.2'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [c8f79a88ceae91ae0571ac972f7a9b2a, screenshot {}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.57, chrome: {chromedriverVersion: 147.0.7727.57 (b4f28b5637d0..., userDataDir: C:\Users\Saumya\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62084}, goog:processID: 11376, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62084/devtoo..., se:cdpVersion: 147.0.7727.57, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: c8f79a88ceae91ae0571ac972f7a9b2a]]>
+Command: [58abb1e26db050529c8be0b341b9cb02, actions {actions=[org.openqa.selenium.interactions.Sequence@42ea287]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.102, chrome: {chromedriverVersion: 147.0.7727.57 (b4f28b5637d0..., userDataDir: C:\Users\Saumya\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52789}, goog:processID: 760, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52789/devtoo..., se:cdpVersion: 147.0.7727.102, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 58abb1e26db050529c8be0b341b9cb02]]>
             </message>
             <full-stacktrace>
-              <![CDATA[org.openqa.selenium.UnhandledAlertException: unexpected alert open: {Alert text : Organization Name Already Exists!}
-  (Session info: chrome=147.0.7727.57): Organization Name Already Exists!
+              <![CDATA[org.openqa.selenium.json.JsonException: java.lang.reflect.InvocationTargetException
 Build info: version: '4.40.0', revision: 'b3333f1'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '19.0.2'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [c8f79a88ceae91ae0571ac972f7a9b2a, screenshot {}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.57, chrome: {chromedriverVersion: 147.0.7727.57 (b4f28b5637d0..., userDataDir: C:\Users\Saumya\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62084}, goog:processID: 11376, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62084/devtoo..., se:cdpVersion: 147.0.7727.57, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: c8f79a88ceae91ae0571ac972f7a9b2a
-at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:140)
-at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:49)
-at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:223)
+Command: [58abb1e26db050529c8be0b341b9cb02, actions {actions=[org.openqa.selenium.interactions.Sequence@42ea287]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.102, chrome: {chromedriverVersion: 147.0.7727.57 (b4f28b5637d0..., userDataDir: C:\Users\Saumya\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52789}, goog:processID: 760, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52789/devtoo..., se:cdpVersion: 147.0.7727.102, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 58abb1e26db050529c8be0b341b9cb02
+at org.openqa.selenium.json.JsonOutput.convertUsingMethod(JsonOutput.java:521)
+at org.openqa.selenium.json.JsonOutput.lambda$new$15(JsonOutput.java:179)
+at org.openqa.selenium.json.JsonOutput.write0(JsonOutput.java:410)
+at org.openqa.selenium.json.JsonOutput.lambda$new$21(JsonOutput.java:201)
+at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:179)
+at java.base/java.util.Iterator.forEachRemaining(Iterator.java:133)
+at java.base/java.util.Spliterators$IteratorSpliterator.forEachRemaining(Spliterators.java:1939)
+at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+at org.openqa.selenium.json.JsonOutput.lambda$new$22(JsonOutput.java:201)
+at org.openqa.selenium.json.JsonOutput.write0(JsonOutput.java:410)
+at org.openqa.selenium.json.JsonOutput.lambda$new$23(JsonOutput.java:219)
+at java.base/java.util.Map.forEach(Map.java:733)
+at org.openqa.selenium.json.JsonOutput.lambda$new$24(JsonOutput.java:214)
+at org.openqa.selenium.json.JsonOutput.write0(JsonOutput.java:410)
+at org.openqa.selenium.json.JsonOutput.write(JsonOutput.java:397)
+at org.openqa.selenium.json.Json.toJson(Json.java:133)
+at org.openqa.selenium.json.Json.toJson(Json.java:119)
+at org.openqa.selenium.remote.codec.AbstractHttpCommandCodec.encode(AbstractHttpCommandCodec.java:241)
+at org.openqa.selenium.remote.codec.AbstractHttpCommandCodec.encode(AbstractHttpCommandCodec.java:112)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:211)
 at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
 at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
 at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:601)
-at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:678)
-at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:682)
-at org.openqa.selenium.remote.RemoteWebDriver.getScreenshotAs(RemoteWebDriver.java:390)
-at com.crm.ClientManagementSystem.GenericLibrary.ListenerImplementation.onTestFailure(ListenerImplementation.java:37)
-at org.testng.internal.TestListenerHelper.runTestListeners(TestListenerHelper.java:115)
-at org.testng.internal.invokers.TestInvoker.runTestResultListener(TestInvoker.java:285)
-at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:777)
+at org.openqa.selenium.remote.RemoteWebDriver.perform(RemoteWebDriver.java:691)
+at org.openqa.selenium.interactions.Actions$BuiltAction.perform(Actions.java:616)
+at org.openqa.selenium.interactions.Actions.perform(Actions.java:581)
+at com.crm.ClientManagementSystem.GenericLibrary.SeleniumUtility.mousehover(SeleniumUtility.java:28)
+at com.crm.ClientManagementSystem.GenericLibrary.Baseclass.LogoutCms(Baseclass.java:54)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:836)
+at org.testng.internal.invokers.TestInvoker.runAfterConfigurations(TestInvoker.java:805)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:781)
 at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
 at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
 at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
 at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
 at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
 at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
-at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
 at org.testng.TestRunner.privateRun(TestRunner.java:741)
 at org.testng.TestRunner.run(TestRunner.java:616)
 at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
@@ -89,31 +125,66 @@ at org.testng.TestNG.run(TestNG.java:1079)
 at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
 at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
 at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+Suppressed: org.openqa.selenium.json.JsonException: Attempting to close incomplete json stream
+Build info: version: '4.40.0', revision: 'b3333f1'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: driver.version: RemoteWebDriver
+at org.openqa.selenium.json.JsonOutput.close(JsonOutput.java:432)
+at org.openqa.selenium.json.Json.toJson(Json.java:131)
+... 43 more
+Caused by: java.lang.reflect.InvocationTargetException
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:118)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.openqa.selenium.json.JsonOutput.convertUsingMethod(JsonOutput.java:517)
+... 64 more
+Caused by: org.openqa.selenium.UnhandledAlertException: unexpected alert open: {Alert text : Organization Name Already Exists!}
+  (Session info: chrome=147.0.7727.102): Organization Name Already Exists!
+Build info: version: '4.40.0', revision: 'b3333f1'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [58abb1e26db050529c8be0b341b9cb02, findElement {value=//img[@src='themes/softed/images/user.PNG'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.102, chrome: {chromedriverVersion: 147.0.7727.57 (b4f28b5637d0..., userDataDir: C:\Users\Saumya\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52789}, goog:processID: 760, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52789/devtoo..., se:cdpVersion: 147.0.7727.102, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 58abb1e26db050529c8be0b341b9cb02
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:140)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:49)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:223)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:601)
+at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:166)
+at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:60)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:424)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:418)
+at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+at jdk.proxy2/jdk.proxy2.$Proxy20.getWrappedElement(Unknown Source)
+at org.openqa.selenium.interactions.PointerInput$Origin.asArg(PointerInput.java:262)
+at org.openqa.selenium.interactions.PointerInput$Move.encode(PointerInput.java:211)
+at org.openqa.selenium.interactions.Sequence.encode(Sequence.java:74)
+at org.openqa.selenium.interactions.Sequence.toJson(Sequence.java:83)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+... 66 more
 ]]>
             </full-stacktrace>
-          </exception> <!-- org.openqa.selenium.UnhandledAlertException -->
+          </exception> <!-- org.openqa.selenium.json.JsonException -->
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- create -->
-        <test-method is-config="true" signature="logintoCMS()[pri:0, instance:com.crm.ClientManagementSystem.Organization.CreateOrganization@7c6908d7]" started-at="2026-04-19T16:35:00 IST" name="logintoCMS" finished-at="2026-04-19T16:35:01 IST" duration-ms="255" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- logintoCMS -->
-        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.crm.ClientManagementSystem.Organization.CreateOrganization@7c6908d7]" started-at="2026-04-19T16:35:19 IST" name="closeBrowser" finished-at="2026-04-19T16:35:19 IST" duration-ms="418" status="PASS">
+        </test-method> <!-- LogoutCms -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.crm.ClientManagementSystem.Organization.CreateOrganizationTest@79079097]" started-at="2026-04-21T18:59:55 IST" name="closeBrowser" finished-at="2026-04-21T18:59:56 IST" duration-ms="333" status="PASS">
           <reporter-output>
             <line>
               <![CDATA[Browser closed]]>
             </line>
           </reporter-output>
         </test-method> <!-- closeBrowser -->
-        <test-method is-config="true" signature="disconnectDatabase()[pri:0, instance:com.crm.ClientManagementSystem.Organization.CreateOrganization@7c6908d7]" started-at="2026-04-19T16:35:19 IST" name="disconnectDatabase" finished-at="2026-04-19T16:35:19 IST" duration-ms="0" status="PASS">
+        <test-method is-config="true" signature="disconnectDatabase()[pri:0, instance:com.crm.ClientManagementSystem.Organization.CreateOrganizationTest@79079097]" started-at="2026-04-21T18:59:56 IST" name="disconnectDatabase" finished-at="2026-04-21T18:59:56 IST" duration-ms="0" status="PASS">
           <reporter-output>
             <line>
               <![CDATA[Database disconnected]]>
             </line>
           </reporter-output>
         </test-method> <!-- disconnectDatabase -->
-      </class> <!-- com.crm.ClientManagementSystem.Organization.CreateOrganization -->
+      </class> <!-- com.crm.ClientManagementSystem.Organization.CreateOrganizationTest -->
     </test> <!-- Default test -->
   </suite> <!-- Default suite -->
 </testng-results>
